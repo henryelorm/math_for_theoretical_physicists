@@ -1,0 +1,539 @@
+FOUNDATIONS: COMPLETE LESSON INDEX
+Edition 0.3, 3 December 2026
+238 units: original IDs 1-236 preserved; 237 and 238 inserted in reading order.
+Lessons 1–12 (Mathematical language and proof) are authored; 226 units remain planned.
+Lesson ID is a stable identifier, not its reading position.
+Requirements for authored lessons were checked against the supplied explanations; planned requirements remain provisional.
+
+MATHEMATICAL LANGUAGE AND PROOF
+1. Mathematical statements, definitions, axioms, and theorems [AVAILABLE; reading position 1]
+   Required: none. Recommended: none.
+2. Propositional logic: and, or, not, and implication [AVAILABLE; reading position 2]
+   Required: 1. Recommended: none.
+3. Quantifiers: for every and there exists [AVAILABLE; reading position 3]
+   Required: 1, 2. Recommended: none.
+4. Negating statements involving quantifiers [AVAILABLE; reading position 4]
+   Required: 3. Recommended: none.
+5. Necessary and sufficient conditions; logical equivalence [AVAILABLE; reading position 5]
+   Required: 2, 3. Recommended: 4.
+6. Direct proofs and proofs by contrapositive [AVAILABLE; reading position 6]
+   Required: 5. Recommended: none.
+7. Proof by contradiction [AVAILABLE; reading position 7]
+   Required: 4, 6. Recommended: none.
+8. Mathematical induction and strong induction [AVAILABLE; reading position 8]
+   Required: 6. Recommended: 7.
+9. Existence and uniqueness proofs [AVAILABLE; reading position 9]
+   Required: 3, 6. Recommended: 8.
+10. Counterexamples and recognising invalid arguments [AVAILABLE; reading position 10]
+   Required: 3, 4, 5. Recommended: 9.
+11. Writing clear proofs and identifying hidden assumptions [AVAILABLE; reading position 11]
+   Required: 6, 7, 8, 9, 10. Recommended: none.
+12. Proof workshop: numbers, sets, and functions [AVAILABLE; reading position 12]
+   Required: 3, 5, 6, 8, 9, 11. Recommended: none.
+
+SETS, FUNCTIONS, AND ABSTRACT CONSTRUCTIONS
+13. Sets, subsets, unions, intersections, and complements [PLANNED; reading position 13]
+   Required: none. Recommended: none.
+14. Cartesian products, power sets, and indexed families [PLANNED; reading position 14]
+   Required: 13. Recommended: none.
+15. Functions: domains, codomains, images, and inverse images [PLANNED; reading position 15]
+   Required: 13. Recommended: 14.
+16. Injective, surjective, and bijective functions [PLANNED; reading position 16]
+   Required: 15. Recommended: none.
+17. Composition and inverse functions [PLANNED; reading position 17]
+   Required: 15, 16. Recommended: none.
+18. Finite sets, countability, and uncountability [PLANNED; reading position 18]
+   Required: 16. Recommended: 17.
+19. Relations, equivalence relations, and partitions [PLANNED; reading position 19]
+   Required: 13. Recommended: 18.
+20. Quotient sets, equivalence classes, and well-defined maps [PLANNED; reading position 20]
+   Required: 19. Recommended: none.
+
+COMPUTATIONAL FOUNDATIONS: SELECTIVE REVIEW
+21. Algebraic manipulation, equations, inequalities, and absolute values [PLANNED; reading position 21]
+   Required: none. Recommended: none.
+22. Functions, graphs, exponentials, logarithms, and trigonometry [PLANNED; reading position 22]
+   Required: none. Recommended: 21.
+23. Complex numbers: Cartesian and polar forms, exponentials, and roots [PLANNED; reading position 23]
+   Required: none. Recommended: 22.
+24. Single-variable differentiation and Taylor approximations [PLANNED; reading position 24]
+   Required: none. Recommended: 23.
+25. Integration techniques and improper integrals [PLANNED; reading position 25]
+   Required: none. Recommended: 24.
+26. Computational sequences, series, and power series [PLANNED; reading position 26]
+   Required: none. Recommended: 25.
+27. Partial derivatives, multiple integrals, and coordinate changes [PLANNED; reading position 27]
+   Required: none. Recommended: 26.
+28. Vector calculus and elementary first- and second-order ODEs [PLANNED; reading position 28]
+   Required: none. Recommended: 27.
+
+ABSTRACT LINEAR ALGEBRA
+29. Fields, vector spaces, and subspaces [PLANNED; reading position 29]
+   Required: 20, 21, 23. Recommended: none.
+30. Linear combinations, spans, and linear independence [PLANNED; reading position 30]
+   Required: 29. Recommended: none.
+31. Bases, dimension, and coordinates [PLANNED; reading position 31]
+   Required: 30. Recommended: none.
+32. Linear maps and their matrix representations [PLANNED; reading position 32]
+   Required: 31. Recommended: none.
+33. Kernels, images, and the rank-nullity theorem [PLANNED; reading position 33]
+   Required: 32. Recommended: none.
+34. Direct sums and quotient vector spaces [PLANNED; reading position 34]
+   Required: 29, 33. Recommended: none.
+35. Dual spaces, dual bases, and linear functionals [PLANNED; reading position 35]
+   Required: 32. Recommended: 34.
+237. Determinants: alternating multilinear forms, properties, and the characteristic polynomial [PLANNED; reading position 36]
+   Required: 31, 32, 35. Recommended: none.
+36. Eigenvalues, eigenvectors, and invariant subspaces [PLANNED; reading position 37]
+   Required: 32, 237. Recommended: 35.
+37. Diagonalisation, minimal polynomials, and Jordan-form introduction [PLANNED; reading position 38]
+   Required: 36. Recommended: none.
+38. Inner products, norms, orthogonality, and Gram-Schmidt [PLANNED; reading position 39]
+   Required: 29, 31. Recommended: 37.
+39. Orthogonal projections and least squares [PLANNED; reading position 40]
+   Required: 38. Recommended: none.
+40. Adjoints; unitary, normal, and self-adjoint operators [PLANNED; reading position 41]
+   Required: 35, 38. Recommended: 39.
+41. Finite-dimensional spectral theorem and singular value decomposition [PLANNED; reading position 42]
+   Required: 36, 40. Recommended: none.
+42. Bilinear forms, tensor products, and Schmidt decomposition [PLANNED; reading position 43]
+   Required: 35, 41. Recommended: none.
+
+RIGOROUS REAL ANALYSIS
+43. Ordered fields, supremum, infimum, and completeness of the real numbers [PLANNED; reading position 44]
+   Required: 12, 24, 26. Recommended: none.
+44. Sequences and rigorous definitions of convergence [PLANNED; reading position 45]
+   Required: 12, 24, 26. Recommended: 43.
+45. Cauchy sequences and completeness [PLANNED; reading position 46]
+   Required: 12, 24, 26. Recommended: 44.
+46. Subsequences, boundedness, and Bolzano-Weierstrass [PLANNED; reading position 47]
+   Required: 12, 24, 26. Recommended: 45.
+47. Infinite series and convergence tests [PLANNED; reading position 48]
+   Required: 12, 24, 26. Recommended: 46.
+48. Function limits and epsilon-delta arguments [PLANNED; reading position 49]
+   Required: 12, 24, 26. Recommended: 47.
+49. Continuity and uniform continuity [PLANNED; reading position 50]
+   Required: 12, 24, 26. Recommended: 48.
+50. Differentiation and the mean value theorem [PLANNED; reading position 51]
+   Required: 12, 24, 26. Recommended: 49.
+51. Taylor theorem and rigorous error estimates [PLANNED; reading position 52]
+   Required: 12, 24, 26. Recommended: 50.
+52. Riemann integration and the fundamental theorem of calculus [PLANNED; reading position 53]
+   Required: 12, 24, 26. Recommended: 51.
+53. Sequences of functions: pointwise and uniform convergence [PLANNED; reading position 54]
+   Required: 12, 24, 26. Recommended: 52.
+54. Function series and power series [PLANNED; reading position 55]
+   Required: 12, 24, 26. Recommended: 53.
+55. Conditions for interchanging limits, derivatives, and integrals [PLANNED; reading position 56]
+   Required: 12, 24, 26. Recommended: 54.
+
+ABSTRACT ALGEBRA
+56. Groups and examples of symmetry groups [PLANNED; reading position 57]
+   Required: 20. Recommended: none.
+57. Subgroups, cyclic groups, and element orders [PLANNED; reading position 58]
+   Required: 56. Recommended: none.
+58. Permutation groups [PLANNED; reading position 59]
+   Required: 56. Recommended: 57.
+59. Cosets and Lagrange theorem [PLANNED; reading position 60]
+   Required: 57. Recommended: 58.
+60. Homomorphisms, kernels, and images [PLANNED; reading position 61]
+   Required: 56. Recommended: 59.
+61. Normal subgroups and quotient groups [PLANNED; reading position 62]
+   Required: 59, 60. Recommended: none.
+62. Group isomorphism theorems [PLANNED; reading position 63]
+   Required: 61. Recommended: none.
+63. Group actions, orbits, and stabilisers [PLANNED; reading position 64]
+   Required: 56. Recommended: 62.
+64. Rings, subrings, and integral domains [PLANNED; reading position 65]
+   Required: 56. Recommended: 63.
+65. Ideals, quotient rings, and ring homomorphisms [PLANNED; reading position 66]
+   Required: 64. Recommended: none.
+66. Fields and polynomial rings [PLANNED; reading position 67]
+   Required: 64. Recommended: 65.
+
+METRIC SPACES AND TOPOLOGY
+67. Metric spaces and examples beyond Euclidean space [PLANNED; reading position 68]
+   Required: 44, 48. Recommended: none.
+68. Open sets, closed sets, interior, closure, and boundary [PLANNED; reading position 69]
+   Required: 67. Recommended: none.
+69. Convergence and continuity in metric spaces [PLANNED; reading position 70]
+   Required: 48, 68. Recommended: none.
+70. Complete metric spaces and contraction mappings [PLANNED; reading position 71]
+   Required: 45, 67. Recommended: 69.
+71. Compactness, sequential compactness, and their metric-space relationship [PLANNED; reading position 72]
+   Required: 46, 68, 69. Recommended: 70.
+72. Connectedness and path connectedness [PLANNED; reading position 73]
+   Required: 68, 69. Recommended: 71.
+73. Topological spaces, bases, and continuous maps [PLANNED; reading position 74]
+   Required: 13, 15, 68. Recommended: 72.
+74. Subspace, product, and quotient topologies [PLANNED; reading position 75]
+   Required: 20, 73. Recommended: none.
+75. Homeomorphisms and distinguishing spaces by their properties [PLANNED; reading position 76]
+   Required: 69, 74. Recommended: none.
+238. Separation and countability axioms; compactness in topological spaces [PLANNED; reading position 77]
+   Required: 71, 73, 74. Recommended: 75.
+
+RIGOROUS MULTIVARIABLE ANALYSIS
+76. Norms and limits in finite-dimensional spaces [PLANNED; reading position 78]
+   Required: 38, 49. Recommended: none.
+77. Differentiability as approximation by a linear map [PLANNED; reading position 79]
+   Required: 32, 76. Recommended: none.
+78. Jacobians, directional derivatives, and the chain rule [PLANNED; reading position 80]
+   Required: 77. Recommended: none.
+79. Inverse function theorem [PLANNED; reading position 81]
+   Required: 78. Recommended: none.
+80. Implicit function theorem [PLANNED; reading position 82]
+   Required: 79. Recommended: none.
+81. Higher derivatives, Hessians, and constrained optimisation [PLANNED; reading position 83]
+   Required: 78, 80. Recommended: none.
+82. Multiple integration and the change-of-variables theorem [PLANNED; reading position 84]
+   Required: 25, 78, 237. Recommended: 81.
+
+COMPLEX ANALYSIS
+83. Complex functions, limits, and differentiability [PLANNED; reading position 85]
+   Required: 23, 25, 48. Recommended: none.
+84. Holomorphic functions and Cauchy-Riemann equations [PLANNED; reading position 86]
+   Required: 23, 25, 48. Recommended: 83.
+85. Complex contour integration [PLANNED; reading position 87]
+   Required: 23, 25, 48. Recommended: 84.
+86. Cauchy theorem and its domain assumptions [PLANNED; reading position 88]
+   Required: 23, 25, 48. Recommended: 85.
+87. Cauchy integral formula and consequences [PLANNED; reading position 89]
+   Required: 23, 25, 48. Recommended: 86.
+88. Taylor and Laurent expansions [PLANNED; reading position 90]
+   Required: 23, 25, 48. Recommended: 87.
+89. Singularities, residues, and contour applications [PLANNED; reading position 91]
+   Required: 23, 25, 48. Recommended: 88.
+90. Analytic continuation, logarithm branches, and branch cuts [PLANNED; reading position 92]
+   Required: 23, 25, 48. Recommended: 89.
+
+ELEMENTARY PROBABILITY
+91. Counting methods: permutations and combinations [PLANNED; reading position 93]
+   Required: 13. Recommended: none.
+92. Sample spaces, events, and probability axioms [PLANNED; reading position 94]
+   Required: 91. Recommended: none.
+93. Conditional probability, independence, and Bayes theorem [PLANNED; reading position 95]
+   Required: 92. Recommended: none.
+94. Discrete random variables and common distributions [PLANNED; reading position 96]
+   Required: 92. Recommended: 93.
+95. Continuous random variables and probability densities [PLANNED; reading position 97]
+   Required: 25, 92. Recommended: 94.
+96. Joint distributions, marginal distributions, and conditional distributions [PLANNED; reading position 98]
+   Required: 27, 93, 94, 95. Recommended: none.
+97. Expectation, variance, covariance, and transformations [PLANNED; reading position 99]
+   Required: 96. Recommended: none.
+98. Laws of large numbers and central limit theorem: statements and applications [PLANNED; reading position 100]
+   Required: 97. Recommended: none.
+
+MEASURE THEORY AND INTEGRATION
+99. Sigma-algebras and measurable spaces [PLANNED; reading position 101]
+   Required: 55, 67. Recommended: none.
+100. Measures and the construction of Lebesgue measure [PLANNED; reading position 102]
+   Required: 99. Recommended: none.
+101. Measurable functions and almost-everywhere statements [PLANNED; reading position 103]
+   Required: 99, 100. Recommended: none.
+102. Lebesgue integration [PLANNED; reading position 104]
+   Required: 101. Recommended: none.
+103. Monotone convergence and Fatou lemma [PLANNED; reading position 105]
+   Required: 102. Recommended: none.
+104. Dominated convergence and applications [PLANNED; reading position 106]
+   Required: 103. Recommended: none.
+105. Product measures, Tonelli theorem, and Fubini theorem [PLANNED; reading position 107]
+   Required: 104. Recommended: none.
+106. Lp spaces and Holder and Minkowski inequalities [PLANNED; reading position 108]
+   Required: 104. Recommended: 105.
+107. Modes of convergence: almost everywhere, in measure, and in Lp [PLANNED; reading position 109]
+   Required: 106. Recommended: none.
+
+FUNCTIONAL ANALYSIS
+108. Normed vector spaces and Banach spaces [PLANNED; reading position 110]
+   Required: 35, 70, 106. Recommended: none.
+109. Bounded linear maps and operator norms [PLANNED; reading position 111]
+   Required: 108. Recommended: none.
+110. Continuous dual spaces and the Hahn-Banach theorem [PLANNED; reading position 112]
+   Required: 35, 109. Recommended: none.
+111. Baire category and the uniform boundedness principle [PLANNED; reading position 113]
+   Required: 70, 109. Recommended: 110.
+112. Open mapping and closed graph theorems [PLANNED; reading position 114]
+   Required: 111. Recommended: none.
+113. Hilbert spaces, orthonormal systems, and completeness [PLANNED; reading position 115]
+   Required: 38, 108. Recommended: 112.
+114. Projection theorem and the Riesz representation theorem [PLANNED; reading position 116]
+   Required: 113. Recommended: none.
+115. Weak convergence and weak-star convergence [PLANNED; reading position 117]
+   Required: 110, 114. Recommended: none.
+116. Compact operators [PLANNED; reading position 118]
+   Required: 71, 109. Recommended: 115.
+117. Spectral theory of compact self-adjoint operators [PLANNED; reading position 119]
+   Required: 40, 114, 116. Recommended: none.
+
+FOURIER ANALYSIS AND DISTRIBUTIONS
+118. Orthogonal expansions and Fourier series [PLANNED; reading position 120]
+   Required: 41, 106. Recommended: none.
+119. Pointwise, uniform, and L2 convergence of Fourier series [PLANNED; reading position 121]
+   Required: 55, 118. Recommended: none.
+120. Fourier transforms, convolution, and inversion [PLANNED; reading position 122]
+   Required: 104, 105. Recommended: 119.
+121. Parseval identity and Plancherel theorem [PLANNED; reading position 123]
+   Required: 113, 120. Recommended: none.
+122. Test functions and distributions [PLANNED; reading position 124]
+   Required: 55, 78, 108. Recommended: 121.
+123. Distributional derivatives and the Dirac delta [PLANNED; reading position 125]
+   Required: 122. Recommended: none.
+124. Tempered distributions and their Fourier transforms [PLANNED; reading position 126]
+   Required: 120, 123. Recommended: none.
+125. Fundamental solutions and Green functions [PLANNED; reading position 127]
+   Required: 124. Recommended: none.
+
+DIFFERENTIAL EQUATIONS AND VARIATIONAL METHODS
+126. ODE existence, uniqueness, and dependence on initial conditions [PLANNED; reading position 128]
+   Required: 28, 70. Recommended: none.
+127. Linear systems, matrix exponentials, and fundamental solutions [PLANNED; reading position 129]
+   Required: 32, 126. Recommended: none.
+128. Dynamical systems, equilibria, and stability [PLANNED; reading position 130]
+   Required: 127. Recommended: none.
+129. Calculus of variations and Euler-Lagrange equations [PLANNED; reading position 131]
+   Required: 55, 78. Recommended: 128.
+130. PDE classification: elliptic, parabolic, and hyperbolic equations [PLANNED; reading position 132]
+   Required: 28, 78. Recommended: 129.
+131. Heat, wave, Laplace, and Schrodinger equations [PLANNED; reading position 133]
+   Required: 120, 130. Recommended: none.
+132. Weak derivatives and Sobolev spaces [PLANNED; reading position 134]
+   Required: 106, 123. Recommended: 131.
+133. Weak formulations, boundary conditions, and existence methods [PLANNED; reading position 135]
+   Required: 112, 114, 132. Recommended: none.
+134. Variational methods for eigenvalues and energy minimisation [PLANNED; reading position 136]
+   Required: 117, 129, 133. Recommended: none.
+
+OPERATORS AND RIGOROUS QUANTUM MECHANICS
+135. Densely defined operators and operator domains [PLANNED; reading position 137]
+   Required: 109, 113. Recommended: none.
+136. Closed operators, closures, and adjoints [PLANNED; reading position 138]
+   Required: 112, 135. Recommended: none.
+137. Symmetric versus self-adjoint operators [PLANNED; reading position 139]
+   Required: 136. Recommended: none.
+138. Self-adjoint extensions and boundary conditions [PLANNED; reading position 140]
+   Required: 137. Recommended: none.
+139. Resolvents, spectra, and spectral measures [PLANNED; reading position 141]
+   Required: 136. Recommended: 138.
+140. Spectral theorem and functional calculus for self-adjoint operators [PLANNED; reading position 142]
+   Required: 105, 137, 139. Recommended: none.
+141. Unitary evolution and Stone theorem [PLANNED; reading position 143]
+   Required: 140. Recommended: none.
+142. Schrodinger operators, quadratic forms, and perturbation methods [PLANNED; reading position 144]
+   Required: 125, 134, 140. Recommended: 141.
+
+REPRESENTATION THEORY AND LIE THEORY
+143. Finite-dimensional complex representations of finite groups [PLANNED; reading position 145]
+   Required: 32, 60. Recommended: none.
+144. Invariant subspaces, irreducibility, and Maschke theorem [PLANNED; reading position 146]
+   Required: 143. Recommended: none.
+145. Schur lemma, characters, and orthogonality relations [PLANNED; reading position 147]
+   Required: 144. Recommended: none.
+146. Character tables, irreducible decomposition, and point-group applications [PLANNED; reading position 148]
+   Required: 145. Recommended: none.
+147. Matrix Lie groups and their Lie algebras [PLANNED; reading position 149]
+   Required: 32, 56, 78. Recommended: 146.
+148. Exponential maps, generators, and commutation relations [PLANNED; reading position 150]
+   Required: 147. Recommended: none.
+149. Representations of SO(3) and SU(2): rotations and spin [PLANNED; reading position 151]
+   Required: 40, 148. Recommended: none.
+150. Tensor-product representations and angular-momentum addition [PLANNED; reading position 152]
+   Required: 42, 149. Recommended: none.
+
+DIFFERENTIAL GEOMETRY
+151. Smooth manifolds, charts, and atlases [PLANNED; reading position 153]
+   Required: 74, 79, 80, 238. Recommended: none.
+152. Smooth maps and coordinate independence [PLANNED; reading position 154]
+   Required: 151. Recommended: none.
+153. Tangent spaces, tangent maps, and vector fields [PLANNED; reading position 155]
+   Required: 77, 152. Recommended: none.
+154. Cotangent spaces and tensor fields [PLANNED; reading position 156]
+   Required: 35, 153. Recommended: none.
+155. Differential forms and exterior algebra [PLANNED; reading position 157]
+   Required: 42, 154, 237. Recommended: none.
+156. Exterior derivative and pullbacks [PLANNED; reading position 158]
+   Required: 155. Recommended: none.
+157. Integration on manifolds and orientation [PLANNED; reading position 159]
+   Required: 82, 155. Recommended: 156.
+158. Generalised Stokes theorem [PLANNED; reading position 160]
+   Required: 156, 157. Recommended: none.
+159. Flows, Lie brackets, and Lie derivatives [PLANNED; reading position 161]
+   Required: 153, 156. Recommended: 158.
+160. Introduction to vector bundles and sections [PLANNED; reading position 162]
+   Required: 74, 152, 154. Recommended: 159.
+
+GRADUATE PROBABILITY AND STOCHASTIC PROCESSES
+161. Probability spaces and measurable random variables [PLANNED; reading position 163]
+   Required: 98, 105. Recommended: none.
+162. Integration as expectation and convergence of random variables [PLANNED; reading position 164]
+   Required: 104, 161. Recommended: none.
+163. Conditional expectation [PLANNED; reading position 165]
+   Required: 162. Recommended: none.
+164. Rigorous laws of large numbers [PLANNED; reading position 166]
+   Required: 163. Recommended: none.
+165. Weak convergence, characteristic functions, and central limit theorems [PLANNED; reading position 167]
+   Required: 120, 164. Recommended: none.
+166. Markov chains and Markov processes [PLANNED; reading position 168]
+   Required: 163. Recommended: 165.
+167. Martingales and introductory stopping-time methods [PLANNED; reading position 169]
+   Required: 163. Recommended: 166.
+168. Brownian motion and an introduction to stochastic dynamics [PLANNED; reading position 170]
+   Required: 165, 166, 167. Recommended: none.
+
+ADVANCED QUANTUM THEORY AND QUANTUM INFORMATION
+169. Positive operators, density matrices, and quantum measurements [PLANNED; reading position 171]
+   Required: 40, 41. Recommended: none.
+170. Composite systems, partial traces, and entanglement [PLANNED; reading position 172]
+   Required: 42, 169. Recommended: none.
+171. Completely positive maps, Kraus representations, and quantum channels [PLANNED; reading position 173]
+   Required: 169, 170. Recommended: none.
+172. Matrix inequalities, quantum entropy, and relative entropy [PLANNED; reading position 174]
+   Required: 41, 169. Recommended: 171.
+173. Quantum simulation and mathematical foundations of quantum algorithms [PLANNED; reading position 175]
+   Required: 171. Recommended: 172.
+174. Tensor networks, matrix product states, and approximation [PLANNED; reading position 176]
+   Required: 42, 170. Recommended: 173.
+175. Infinite-dimensional quantum systems and operator-algebra foundations [PLANNED; reading position 177]
+   Required: 114, 140. Recommended: 174.
+176. Mathematical foundations of interacting quantum many-body systems [PLANNED; reading position 178]
+   Required: 142, 175. Recommended: none.
+
+CONDENSED MATTER AND MATERIALS MATHEMATICS
+177. Crystal lattices, reciprocal lattices, and Brillouin zones [PLANNED; reading position 179]
+   Required: 38, 63. Recommended: none.
+178. Point groups, space groups, and translation subgroups [PLANNED; reading position 180]
+   Required: 63, 146, 177. Recommended: none.
+179. Translation characters, wavevectors, and little groups [PLANNED; reading position 181]
+   Required: 145, 178. Recommended: none.
+180. Space-group representations and projective representations where needed [PLANNED; reading position 182]
+   Required: 179. Recommended: none.
+181. Periodic operators and Bloch-Floquet theory [PLANNED; reading position 183]
+   Required: 120, 139, 177. Recommended: 180.
+182. Spectral and variational methods for electronic structure [PLANNED; reading position 184]
+   Required: 134, 142, 181. Recommended: none.
+183. Homotopy, fundamental groups, homology, and cohomology: introductory tools [PLANNED; reading position 185]
+   Required: 75, 238. Recommended: 182.
+184. Berry phases, Berry connections, curvature, and Chern classes [PLANNED; reading position 186]
+   Required: 158, 160, 177, 181, 183. Recommended: none.
+   Scope: Self-contained introduction to U(1) line bundles over the Brillouin torus: define the Berry connection, curvature, gauge changes, and first Chern number within this unit. Lessons 187/199/217 are later generalisations, not prerequisites.
+185. Mathematical descriptions of topological phases [PLANNED; reading position 187]
+   Required: 184. Recommended: none.
+
+RELATIVITY AND GEOMETRIC PHYSICS
+186. Riemannian and Lorentzian metrics [PLANNED; reading position 188]
+   Required: 154, 160. Recommended: none.
+187. Connections, covariant derivatives, and parallel transport [PLANNED; reading position 189]
+   Required: 154, 186. Recommended: none.
+188. Curvature, torsion, and geometric identities [PLANNED; reading position 190]
+   Required: 187. Recommended: none.
+189. Geodesics and variational characterisations [PLANNED; reading position 191]
+   Required: 129, 187. Recommended: 188.
+190. Lorentzian causal structure [PLANNED; reading position 192]
+   Required: 186, 189. Recommended: none.
+191. Geometric formulation of general relativity [PLANNED; reading position 193]
+   Required: 188, 190. Recommended: none.
+192. Initial-value problems and geometric PDEs [PLANNED; reading position 194]
+   Required: 133, 191. Recommended: none.
+193. Symplectic manifolds and Hamiltonian mechanics [PLANNED; reading position 195]
+   Required: 129, 155, 156. Recommended: 192.
+
+QUANTUM FIELD THEORY AND GAUGE MATHEMATICS
+194. Classical fields, actions, and field-theoretic variational principles [PLANNED; reading position 196]
+   Required: 125, 129. Recommended: none.
+195. Symmetries, Noether theorem, and conserved currents [PLANNED; reading position 197]
+   Required: 159, 194. Recommended: none.
+196. Lie-group representations for relativistic fields [PLANNED; reading position 198]
+   Required: 150. Recommended: 195.
+197. Principal bundles and gauge transformations [PLANNED; reading position 199]
+   Required: 147, 160. Recommended: 196.
+198. Connections, curvature, and gauge fields [PLANNED; reading position 200]
+   Required: 156, 197. Recommended: none.
+199. Characteristic classes and topological aspects of gauge theory [PLANNED; reading position 201]
+   Required: 183, 198. Recommended: none.
+200. Distributions, correlation functions, and propagators in QFT [PLANNED; reading position 202]
+   Required: 125, 141, 194. Recommended: 199.
+201. Regularisation, renormalisation, and effective-field-theory foundations [PLANNED; reading position 203]
+   Required: 89, 200. Recommended: none.
+
+STATISTICAL PHYSICS AND MATHEMATICAL MACHINE LEARNING
+202. Convex sets, convex functions, and convex optimisation [PLANNED; reading position 204]
+   Required: 38, 81. Recommended: none.
+203. Constrained optimisation, duality, and variational formulations [PLANNED; reading position 205]
+   Required: 202. Recommended: none.
+204. Entropy, relative entropy, and information theory [PLANNED; reading position 206]
+   Required: 97, 104. Recommended: 203.
+205. Gibbs measures, partition functions, and equilibrium [PLANNED; reading position 207]
+   Required: 163, 204. Recommended: none.
+206. Stochastic processes in statistical physics [PLANNED; reading position 208]
+   Required: 166, 205. Recommended: none.
+207. Ergodic theory and equilibrium sampling [PLANNED; reading position 209]
+   Required: 166, 205. Recommended: 206.
+208. Large deviations and fluctuation principles [PLANNED; reading position 210]
+   Required: 165, 207. Recommended: none.
+209. Statistical learning theory and symmetry-aware mathematical models [PLANNED; reading position 211]
+   Required: 172, 203, 208. Recommended: none.
+
+RESEARCH: QUANTUM MANY-BODY MATHEMATICS
+210. C*-algebras and states [PLANNED; reading position 212]
+   Required: 117, 140, 175. Recommended: none.
+211. Representations of operator algebras and the GNS construction [PLANNED; reading position 213]
+   Required: 210. Recommended: none.
+212. Von Neumann algebras [PLANNED; reading position 214]
+   Required: 211. Recommended: none.
+213. Thermodynamic limits [PLANNED; reading position 215]
+   Required: 176, 212. Recommended: none.
+214. Spectral gaps and stability [PLANNED; reading position 216]
+   Required: 213. Recommended: none.
+215. Lieb-Robinson bounds and locality [PLANNED; reading position 217]
+   Required: 214. Recommended: none.
+
+RESEARCH: TOPOLOGY AND QUANTUM MATTER
+216. Deeper algebraic topology and cohomology [PLANNED; reading position 218]
+   Required: 183. Recommended: none.
+217. Vector bundles and characteristic classes [PLANNED; reading position 219]
+   Required: 160, 184, 216. Recommended: none.
+218. K-theory [PLANNED; reading position 220]
+   Required: 217. Recommended: none.
+219. Elliptic operators and index theory [PLANNED; reading position 221]
+   Required: 133, 217. Recommended: 218.
+220. Category theory where required by the research problem [PLANNED; reading position 222]
+   Required: 20, 60, 216. Recommended: 219.
+221. Applications to topological quantum matter [PLANNED; reading position 223]
+   Required: 185, 218, 219. Recommended: 220.
+
+RESEARCH: MATHEMATICAL QFT
+222. Advanced distribution theory and wavefront sets [PLANNED; reading position 224]
+   Required: 125, 200. Recommended: none.
+223. Microlocal analysis [PLANNED; reading position 225]
+   Required: 222. Recommended: none.
+224. Constructive quantum field theory [PLANNED; reading position 226]
+   Required: 142, 201. Recommended: 223.
+225. Algebraic quantum field theory [PLANNED; reading position 227]
+   Required: 210, 200. Recommended: 224.
+226. Rigorous renormalisation [PLANNED; reading position 228]
+   Required: 201, 223. Recommended: 225.
+
+RESEARCH: GEOMETRIC PHYSICS
+227. Advanced symplectic geometry and reduction [PLANNED; reading position 229]
+   Required: 193. Recommended: none.
+228. Geometric quantisation [PLANNED; reading position 230]
+   Required: 140, 227. Recommended: none.
+229. Clifford algebras and spin groups [PLANNED; reading position 231]
+   Required: 42, 150. Recommended: 228.
+230. Spin structures, spinors, and Dirac operators [PLANNED; reading position 232]
+   Required: 160, 188, 229. Recommended: none.
+231. Advanced gauge theory and geometric field equations [PLANNED; reading position 233]
+   Required: 198, 230. Recommended: none.
+
+RESEARCH: MATHEMATICAL MATERIALS SCIENCE
+232. Advanced calculus of variations [PLANNED; reading position 234]
+   Required: 133, 134. Recommended: none.
+233. Weak convergence, compactness, and lower semicontinuity [PLANNED; reading position 235]
+   Required: 115, 232. Recommended: none.
+234. Homogenisation and effective continuum descriptions [PLANNED; reading position 236]
+   Required: 233. Recommended: none.
+235. Gamma-convergence [PLANNED; reading position 237]
+   Required: 233. Recommended: 234.
+236. Rigorous electronic-structure theory and selected research problems [PLANNED; reading position 238]
+   Required: 142, 182, 232, 235. Recommended: none.

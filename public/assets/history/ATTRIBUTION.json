@@ -1,0 +1,64 @@
+{
+  "checked_on": "2026-12-03",
+  "assets": [
+    {
+      "file": "euclid-school-of-athens.jpg",
+      "title": "Euclid, detail from The School of Athens",
+      "creator": "Raphael",
+      "date": "1509–1511",
+      "source": "https://commons.wikimedia.org/wiki/File:Euclid.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/2/21/Euclid.jpg",
+      "licence": "Public Domain Mark 1.0; public-domain artwork",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "None; supplied Commons detail retained.",
+      "caption_note": "Later artistic depiction. Identification as Euclid is disputed; also identified as Archimedes. Not an authenticated likeness or eyewitness record."
+    },
+    {
+      "file": "george-boole.jpg",
+      "title": "Portrait of George Boole",
+      "credit": "AIP Emilio Segrè Visual Archives",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Boole.jpg",
+      "original_source": "https://repository.aip.org/islandora/object/nbla%3A295651",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/8/84/Portrait_of_Boole.jpg",
+      "licence": "Public Domain Mark 1.0",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "modifications": "Resized from 2408 × 3040 to a maximum dimension of 800 pixels; no crop.",
+      "caption_note": "Commons metadata date is not used as the historical creation date."
+    },
+    {
+      "file": "elements-1482.jpg",
+      "title": "A page with marginalia from the first printed edition of Euclid’s Elements",
+      "creator": "Euclid (author); Erhard Ratdolt (printer)",
+      "credit": "Folger Shakespeare Library Digital Image Collection, INC E86",
+      "date": "1482",
+      "source": "https://commons.wikimedia.org/wiki/File:Euclid%27s_Elements,_1482.jpg",
+      "original_source": "http://luna.folger.edu/luna/servlet/s/2c163w",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Euclid%27s_Elements%2C_1482.jpg",
+      "licence": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "None; image distributed unchanged. Licence applies to this image, not automatically to the surrounding textbook."
+    },
+    {
+      "file": "gottlob-frege.jpg",
+      "title": "Photograph of Gottlob Frege, circa 1879",
+      "creator": "Unknown photographer",
+      "source": "https://commons.wikimedia.org/wiki/File:Young_frege.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/9/99/Young_frege.jpg",
+      "licence": "Public domain (per Wikimedia Commons file page)",
+      "licence_url": "https://commons.wikimedia.org/wiki/File:Young_frege.jpg",
+      "modifications": "None.",
+      "caption_note": "Identification and approximate date follow the Commons file record. That record lacks a more specific original-source attribution; none is invented here."
+    },
+    {
+      "file": "blaise-pascal.jpg",
+      "title": "Portrait of Blaise Pascal, circa 1690",
+      "creator": "Unknown artist; later portrait in the Versailles collection",
+      "source": "https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles.JPG",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/9/98/Blaise_Pascal_Versailles.JPG",
+      "licence": "Public-domain artwork and faithful reproduction (per Wikimedia Commons file page)",
+      "licence_url": "https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles.JPG",
+      "modifications": "Resized to maximum dimension 800 pixels; no crop.",
+      "caption_note": "Later portrait, not a documentary image of work on induction. No photographer or more precise painter identification is invented."
+    }
+  ]
+}

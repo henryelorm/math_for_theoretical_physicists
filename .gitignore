@@ -1,0 +1,22 @@
+node_modules/
+.DS_Store
+*.tar.gz
+test-results/
+dist/
+playwright-report/
+.vercel/
+
+# Local configuration, credentials, and private maintenance records
+.env
+.env.*
+!.env.example
+.private/
+.openai/
+UPDATE_PLAN.json
+REVIEW.md
+AGENT_2_REVIEW_BRIEF.txt
+SKILL.md
+*.local
+*.pem
+*-study-record.json
+study-record*.json

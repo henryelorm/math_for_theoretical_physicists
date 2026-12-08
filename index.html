@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="An interactive mathematics textbook for theoretical physics. Learn through precise explanations, worked examples, experiments, and written reasoning.">
+    <script>
+      (() => {
+        let saved;
+        try {
+          const key = 'foundations-mathematics-theme';
+          saved = localStorage.getItem(key);
+          if (saved === null) {
+            const older = Object.keys(localStorage).filter(candidate => candidate !== key && candidate.endsWith('-mathematics-theme'));
+            if (older.length === 1) saved = localStorage.getItem(older[0]);
+          }
+        } catch {}
+        const dark = saved === 'dark' || (saved !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      })();
+    </script>
+    <title>Foundations | Mathematics for Theoretical Physics</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><p class="no-script">This interactive edition needs JavaScript for lessons and exercises. Enable JavaScript, or read the linked source textbook: <a href="https://richardhammack.github.io/BookOfProof/">Book of Proof by Richard Hammack</a>.</p></noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
